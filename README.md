@@ -1,4 +1,4 @@
-# Task M1 – Interrupt-Based Sense–Think–Act System
+# Task M1.T1D – Interrupt-Based Sense–Think–Act System
 
 ## Overview
 This project implements an interrupt-driven embedded system using Arduino Uno.
