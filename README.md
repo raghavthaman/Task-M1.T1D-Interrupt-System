@@ -7,12 +7,12 @@ to build a responsive Sense–Think–Act architecture.
 
 ## Features
 - Pin Change Interrupts (PCI) for:
-  - PIR motion sensor
-  - Tilt sensor
-  - Push button
+  1. PIR motion sensor
+  2. Tilt sensor
+  3. Push button
 - Timer Interrupt (Timer1 in CTC mode) for:
-  - 1-second system heartbeat
-  - 3-second LED toggle
+  1. 1-second system heartbeat
+  2. 3-second LED toggle
 - Ultrasonic distance measurement
 - Visual (LED) and audible (buzzer) feedback
 - Clear Serial Monitor logging for TIMER, EVENT, and ACTION
